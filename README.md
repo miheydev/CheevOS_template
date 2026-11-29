@@ -1,105 +1,38 @@
-# CheevOS Template
+# Рабочее пространство для Codex
 
-> Скелет multi-project workspace для работы с [Claude Code](https://docs.claude.com/en/docs/claude-code). Скиллы, команды и правила — сразу из коробки, содержимое проектов — твоё.
+## Для человека
 
-## Что внутри
+В этой папке можно вести несколько проектов, сохранять результаты и научить Codex учитывать ваши задачи.
 
-```
-.
-├── CLAUDE.md                   # Правила для AI (Write-First, безопасность, Date Anchor, anti-bloat, ссылки на скиллы)
-├── PROJECTS.md                 # Дашборд проектов (шаблон, заполнишь под себя)
-├── SERVICES.md                 # Локальные/удалённые сервисы (шаблон)
-├── .gitignore                  # Безопасные дефолты: .env, ключи, токены, логи, кэш
-├── .claudeignore               # Что Claude Code игнорирует при авточтении
-├── INBOX/                      # Корневая входящая папка для сортировки
-├── scripts/                    # Утилиты workspace
-│
-├── .claude/
-│   ├── commands/               # Слэш-команды (параллельные исследования, контент-пайплайн, advisory teams)
-│   └── skills/                 # Скиллы (голос, write-post, mega-polish, video-summary, zamesin JTBD и др.)
-│
-├── example-agency/             # 📘 ПРИМЕР: клиентский проект (CRM, встречи, стратегия)
-│   ├── CLAUDE.md
-│   ├── CRM/{Active,Archive,Prospects}/
-│   ├── Docs/{Strategy,Tasks,Content,Research}/
-│   ├── Client-Meetings/
-│   └── INBOX/
-│
-└── example-knowledge-base/     # 📘 ПРИМЕР: личная база знаний (Wiki, цели, проекты)
-    ├── CLAUDE.md
-    ├── Goals/ Health/ Finance/
-    ├── Projects/{Active,Archive}/
-    ├── Ideas/
-    ├── Wiki/{index,current-focus,sources,log}.md + raw/
-    ├── Brand/Content/{tov-profiles,style-guides,Drafts}/
-    └── Learning/
+```text
+AGENTS.md · CLAUDE.md · README.md · PROJECTS.md · .gitignore
+INBOX/README.md
+project-one/ и project-two/
+  AGENTS.md
+  CRM/README.md · Client-Meetings/README.md · Docs/README.md · INBOX/README.md
+knowledge-base/
+  AGENTS.md · README.md
+  Ideas/README.md · Goals/README.md · Learning/README.md · Wiki/README.md
+skills/README.md
+.agents/skills/
+  setup/SKILL.md · new-project/SKILL.md · inbox/SKILL.md
+.claude/skills → ../.agents/skills
 ```
 
-**Два примерных проекта** (`example-agency/` и `example-knowledge-base/`) — скелеты с правилами (`CLAUDE.md`), README и пустыми папками с пояснениями. Они показывают типичные паттерны организации: клиентская работа и личный second brain. Переименуй, удали или оставь как образцы — на твой выбор.
+1. Создайте пустую папку, лучше в папке с облачной синхронизацией.
+2. Откройте её в приложении Codex.
+3. Отправьте в чат: «Вот шаблон проекта. Возьми его за основу и создай похожую структуру в нашей папке. https://github.com/miheydev/CheevOS_template».
+4. Откройте **новый чат в этой же папке** и напишите `$setup`.
 
-## Быстрый старт
+Если Codex не открывает ссылку, скачайте архив на странице репозитория через **Code → Download ZIP**. Распакуйте его и откройте в Codex саму распакованную папку. При перетаскивании отдельных файлов легко потерять скрытую папку `.agents`.
 
-```bash
-git clone <this-repo> my-workspace
-cd my-workspace
+Прошлая версия шаблона для Claude Code — тег `claude-code-v1`.
 
-# 1. Прочитай CLAUDE.md — подстрой правила под себя
-# 2. Посмотри example-agency/ и example-knowledge-base/ — понять паттерны
-# 3. Переименуй examples или удали их, создай свои подпроекты
-# 4. Обнови PROJECTS.md — дашборд твоих проектов
-# 5. Открой папку в Claude Code / VS Code
-```
+## Для ИИ-агента: как развернуть этот шаблон в папке пользователя
 
-## Что в .claude/
-
-### Команды (`.claude/commands/`)
-
-Запускаются через `/<name>` в Claude Code:
-
-| Команда | Что делает |
-|---|---|
-| `/business-advisory-team` | Обсуждение бизнес-идеи командой из 6 AI-экспертов (3 раунда) |
-| `/product-dev-team` | Обсуждение продуктового/технического решения командой из 6 специалистов |
-| `/idea-quickcheck` | Быстрая проверка бизнес-идеи за 2 минуты (3 эксперта, 1 раунд) |
-| `/deep-research` | Глубокое параллельное исследование темы через 5 субагентов |
-| `/prospect-research` | Исследование потенциального клиента (5 параллельных агентов) |
-| `/prospect-brief` | Внешний брифинг партнёру/клиенту из готового business-analysis.md |
-| `/seo-research` | SEO-исследование — ключевые слова, SERP-анализ, content gap |
-| `/content-ideas` | 10 идей для контента по теме — тренды, боли ЦА, неочевидные углы |
-| `/content-pipeline` | End-to-end генерация контента от идеи до готового поста |
-| `/mega-polish` | Полировка контента от "хорошо" до "отлично" — формулировки, структура |
-| `/evaluate` | Независимая оценка результата через агента-критика с чистым контекстом |
-| `/security-review` | Аудит pending changes ветки — секреты, OWASP, небезопасные паттерны |
-| `/sync-all` | Commit & push всех изменений по всем git-репам в workspace |
-| `/project-context-setup` | Инициализация проектного контекста — 4 базовых файла |
-| `/reflect` | Фиксация урока из ошибки (с маршрутизацией в CLAUDE.md / memory) |
-
-### Скиллы (`.claude/skills/`)
-
-On-demand инструменты, которые вызываются по ключевым словам:
-
-- **Контент:** `write-post`, `tov-write`, `create-docx`, `create-proposal`
-- **Входные данные:** `voice`, `voice-tg`, `video-summary`, `youtube-transcript`, `tg-copy-paste`
-- **Встречи/звонки:** `call-analysis`, `call-quality-review`
-- **Анализ:** `svetofor` (красное/жёлтое/зелёное)
-- **Процессы:** `inbox-root-processing`
-- **Качество текста:** `ai-markers` — чек-лист AI-штампов перед публикацией
-- **Контекст-гигиена:** `context-management` — когда `/compact`, когда `/clear`
-- **Memory:** `memory-audit` — ревизия `MEMORY.md` (orphans / index-only / stale)
-- **Знания:** `llm-wiki` — полный воркфлоу ingest/query/lint
-- **Безопасность:** `telegram-safety` — правила работы с Telegram Client API
-- **Утилиты:** `gen-image` (OpenAI gpt-image)
-- **JTBD:** `zamesin/` — набор скиллов по методологии AJTBD (Замесин)
-
-## Безопасность
-
-Этот шаблон заточен под работу с чувствительными данными (клиенты, сделки, личные документы). Ключевые точки:
-
-- `.gitignore` исключает `.env`, `*.key`, `*.pem`, токены, credentials, `.mcp.json`
-- CLAUDE.md запрещает хранить секреты в `env`-блоке `.mcp.json` (только через `dotenv`)
-- CLAUDE.md требует пинить версии npm-пакетов в `.mcp.json` — защита от supply chain атак
-- Для Telegram Client API (если подключаешь) — жёсткие ограничения на массовые действия
-
-## Лицензия
-
-MIT (или добавь свою)
+1. Если пользователь дал локальную копию, используй её только для чтения и переходи к шагу 2. Для ссылки создай свою временную папку вне рабочей папки пользователя. Скачай туда [архив](https://github.com/miheydev/CheevOS_template/archive/refs/heads/main.zip) и распакуй. Если установлен Git, можно вместо архива выполнить `git clone --depth 1` в свою временную папку.
+2. Помести содержимое непосредственно в корень текущей рабочей папки пользователя. Обязательно копируй скрытые `.agents` и `.gitignore` и все вложенные README. Исключи `.git`, корневой `README.md`, `CLAUDE.md` и `.claude`. Бери только файлы шаблона, перечисленные в дереве выше. Не создавай подпапку `CheevOS_template`.
+3. Перед копированием проверь совпадения имён во всём дереве. Если файл уже есть, оставь его как есть и спроси пользователя, как поступить.
+4. Проверь в рабочей папке пользователя: `AGENTS.md`, `PROJECTS.md`, `INBOX/`, `project-one/`, `project-two/`, `knowledge-base/`, `skills/` и `.agents/skills/setup/SKILL.md`. Повтори копирование недостающих файлов.
+5. Удали только ту временную папку, которую самостоятельно создал на шаге 1. При работе с локальной копией пропусти удаление.
+6. Скажи пользователю: «Структура готова. Откройте новый чат в этой папке и напишите `$setup` — я задам несколько вопросов и настрою пространство под вас».
