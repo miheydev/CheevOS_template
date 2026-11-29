@@ -17,3 +17,7 @@ INBOX/*
 !INBOX/README.md
 */INBOX/*
 !*/INBOX/README.md
+
+# Настройки и MCP (могут содержать локальные пути и секреты)
+.mcp.json
+.claude/settings.local.json
