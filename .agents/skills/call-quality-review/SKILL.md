@@ -125,7 +125,7 @@ Based on the analysis, three key actions for the next meeting:
 
 ## 9. ЗАПИСЬ В ДАШБОРД
 
-Brief record to add to `example-agency/Client-Meetings/Dashboard.md` (if the file does not exist, create it in the same folder or in the `Client-Meetings/` folder of the user's project):
+Brief record to add to `<проект>/Client-Meetings/Dashboard.md` (if the file does not exist, create it in the same folder or in the `Client-Meetings/` folder of the user's project):
 
 ```markdown
 ### YYYY-MM-DD | Клиент | Оценка: X/10

@@ -85,8 +85,8 @@ Keep your report focused and evidence-based. 500-800 words.
 ### Шаг 5: Сохранение
 
 Сохрани результат в файл. Выбор папки:
-- Если контекст клиентского проекта → `example-agency/Docs/Research/`
-- Если личное/финансы или общее → `example-knowledge-base/Wiki/raw/`
+- Если контекст клиентского проекта → `<проект>/Docs/Research/`
+- Если личное/финансы или общее → `knowledge-base/Wiki/raw/`
 - Если подходящей папки нет — в папку `Docs/` текущего проекта
 - Имя файла: `Research-[Тема]-YYYY-MM-DD.md`
 

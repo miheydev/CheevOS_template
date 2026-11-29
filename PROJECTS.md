@@ -10,13 +10,13 @@
 
 Правила: [example-agency/AGENTS.md](example-agency/AGENTS.md)
 
-### База знаний (пример)
+### База знаний
 
 Что: личная база знаний — вики, цели, идеи, голос автора для текстов.
 
-Статус: пример
+Статус: заготовка — наполняйте своим. Папку не переименовывайте: на неё опираются скиллы.
 
-Правила: [example-knowledge-base/AGENTS.md](example-knowledge-base/AGENTS.md)
+Правила: [knowledge-base/AGENTS.md](knowledge-base/AGENTS.md)
 
 ---
 

@@ -20,11 +20,11 @@ description: "Генерирует текст в заданном tone of voice 
 ### 1. Определи профиль
 
 **Если профиль указан явно** (имя файла, путь, или «в моём стиле»):
-- Найди файл в `example-knowledge-base/Brand/Content/tov-profiles/`
+- Найди файл в `knowledge-base/Brand/Content/tov-profiles/`
 - Прочитай его
 
 **Если профиль не указан:**
-- Проверь `example-knowledge-base/Brand/Content/tov-profiles/` — если там один профиль, используй его
+- Проверь `knowledge-base/Brand/Content/tov-profiles/` — если там один профиль, используй его
 - Если несколько — покажи список, спроси какой
 
 **Если профилей нет:**

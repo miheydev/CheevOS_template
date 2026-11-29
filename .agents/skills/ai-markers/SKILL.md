@@ -118,7 +118,7 @@ What must NOT be flagged, and which human details to protect → [references/kee
 
 1. The user's request — a file path or the text itself
 2. Determine the context profile (table above) and say which one you picked
-3. Load `references/patterns-ru.md` and `references/keep-untouched.md`. If the author has a voice (ToV) profile, load it too and let it override any generic style rule. Look for it in `example-knowledge-base/Brand/Content/tov-profiles/`; if there is none, skip this
+3. Load `references/patterns-ru.md` and `references/keep-untouched.md`. If the author has a voice (ToV) profile, load it too and let it override any generic style rule. Look for it in `knowledge-base/Brand/Content/tov-profiles/`; if there is none, skip this
 
 ### Step 2 — Findings
 

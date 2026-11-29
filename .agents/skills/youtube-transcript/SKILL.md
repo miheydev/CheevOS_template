@@ -89,4 +89,4 @@ Frames earn their place when they carry something the transcript cannot: a versi
 ## Related
 
 - Skill `video-review` — critical review of someone else's recording from this transcript (criticality gate, fact-checking, frames, video deletion).
-- Review notes convention (folder layout, mandatory sections) → described in skill `video-review`; notes live in `example-knowledge-base/Learning/`.
+- Review notes convention (folder layout, mandatory sections) → described in skill `video-review`; notes live in `knowledge-base/Learning/`.

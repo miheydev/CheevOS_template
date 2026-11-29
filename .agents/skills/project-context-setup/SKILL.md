@@ -46,8 +46,8 @@ Ask the user questions for each of the 4 files (all in one block, not one at a t
 ### Step 2: Determine the location
 
 Choose a folder for the project:
-- If it is a client project of the agency → `example-agency/CRM/Active/[client]/` (or the matching client folder in the user's own workspace)
-- If it is a personal project → `example-knowledge-base/Projects/Active/[project]/`
+- If it is a client project of the agency → `<проект>/CRM/Active/[client]/` (or the matching client folder in the user's own workspace)
+- If it is a personal project → `knowledge-base/Projects/Active/[project]/`
 - If it is a new standalone project → create a folder for it at the workspace root, and add it to `PROJECTS.md`
 - If none of these fits → the `Docs/` folder of the current project
 

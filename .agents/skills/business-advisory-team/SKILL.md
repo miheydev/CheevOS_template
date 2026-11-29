@@ -275,7 +275,7 @@ description: "Multi-agent discussion of a business idea by a team of 6 AI expert
 3. [шаг] — [срок]
 ```
 
-Сохрани документ в подходящую папку. Если контекст проекта понятен — в папку этого проекта (например, `Docs/Strategy/` или `Docs/Research/` проекта). Если нет — в `example-knowledge-base/Ideas/`.
+Сохрани документ в подходящую папку. Если контекст проекта понятен — в папку этого проекта (например, `Docs/Strategy/` или `Docs/Research/` проекта). Если нет — в `knowledge-base/Ideas/`.
 
 ---
 

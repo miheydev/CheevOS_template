@@ -130,7 +130,7 @@ Return in Russian. Be bold, not safe.
 
 ### Шаг 5 (опционально): Сохранить
 
-Если пользователь просит — сохрани в `example-knowledge-base/Ideas/ideas-YYYY-MM-DD-[slug].md`
+Если пользователь просит — сохрани в `knowledge-base/Ideas/ideas-YYYY-MM-DD-[slug].md`
 
 ---
 

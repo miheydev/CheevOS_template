@@ -9,7 +9,7 @@ description: "Разбирает конкурента или конкуриру�
 
 ## Где живёт база
 
-По умолчанию — `example-agency/Docs/Research/competitors/` (или `Docs/Research/competitors/` в проекте, для которого идёт разбор):
+По умолчанию — `<проект>/Docs/Research/competitors/`, в проекте, для которого идёт разбор:
 
 ```
 competitors/

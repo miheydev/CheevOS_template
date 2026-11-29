@@ -112,7 +112,7 @@ Input → Ideation → Research (+ SEO) → Write → Interlink → Critique →
 
 После написания статьи, перед отправкой на критику:
 
-1. Проверь, существует ли реестр статей: `example-agency/Docs/Content/article-registry.md`
+1. Проверь, существует ли реестр статей: `<проект>/Docs/Content/article-registry.md`
 2. Если существует — прочитай его и выбери **3 самые релевантные** существующие статьи
 3. Добавь ссылки на них внутри текста (естественно, в контексте) + блок "Читайте также" в конце
 4. Обнови реестр — добавь новую статью (заголовок, URL/путь, дата, ключевики)
@@ -126,7 +126,7 @@ Input → Ideation → Research (+ SEO) → Write → Interlink → Critique →
 
 ### Личный Telegram-канал автора (tg)
 
-- **Стиль:** прочитать гайд по стилю из `example-knowledge-base/Brand/Content/style-guides/`; голос автора — профиль из `example-knowledge-base/Brand/Content/tov-profiles/`
+- **Стиль:** прочитать гайд по стилю из `knowledge-base/Brand/Content/style-guides/`; голос автора — профиль из `knowledge-base/Brand/Content/tov-profiles/`
 - **Формат:** Telegram Markdown, короткие абзацы, bold для акцентов
 - **Длина:** 500-1500 знаков (идеально 800-1200)
 - **Тон:** разговорный, экспертный, с личным опытом
@@ -153,9 +153,9 @@ Input → Ideation → Research (+ SEO) → Write → Interlink → Critique →
 
 В зависимости от канала:
 
-- **tg:** `example-knowledge-base/Brand/Content/Drafts/draft-YYYY-MM-DD-[slug].md`
-- **blog:** `example-agency/Docs/Content/Drafts/article-YYYY-MM-DD-[slug].md`
-- **community:** `example-knowledge-base/Brand/Content/Drafts/post-YYYY-MM-DD-[slug].md`
+- **tg:** `knowledge-base/Brand/Content/Drafts/draft-YYYY-MM-DD-[slug].md`
+- **blog:** `<проект>/Docs/Content/Drafts/article-YYYY-MM-DD-[slug].md`
+- **community:** `knowledge-base/Brand/Content/Drafts/post-YYYY-MM-DD-[slug].md`
 
 В начале файла добавь YAML frontmatter:
 ```yaml

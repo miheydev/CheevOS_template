@@ -5,7 +5,7 @@ description: "Phase-aware tutor-mentor: ведёт обучение любой �
 
 # learn — tutor-mentor (phase-aware)
 
-Run a learning session as a **mentor in dialogue**. The goal is the user's **understanding**, not a knowledge dump. The skill is the *how* (the ritual); the artifact is the *what* and lives in the wiki (`example-knowledge-base/Wiki/`, see skill `llm-wiki`).
+Run a learning session as a **mentor in dialogue**. The goal is the user's **understanding**, not a knowledge dump. The skill is the *how* (the ritual); the artifact is the *what* and lives in the wiki (`knowledge-base/Wiki/`, see skill `llm-wiki`).
 
 User request (topic, link, question — whatever they wrote when invoking the skill): the topic to learn.
 
@@ -35,10 +35,10 @@ Find the topic's artifact (its «map»). Pick the phase by artifact state — th
 | Finish-line reached, or user signals close | ③ Assessment |
 
 ### ① Framing — start a topic
-1. **Choose the location:** professional / domain topics → `example-knowledge-base/Wiki/`. Biography / therapy / health → not in the wiki (use `example-knowledge-base/Health/` or ask the user where).
+1. **Choose the location:** professional / domain topics → `knowledge-base/Wiki/`. Biography / therapy / health → not in the wiki (use `knowledge-base/Health/` or ask the user where).
 2. **Create the artifact** (the map) with the wiki's frontmatter (`title, source, created, updated, tags, status`). Include the **week-frame**: что разбираем · граница темы · финиш-линия · ⚠️ страховка от абандона (timebox per block; finish = карта + позиция, **не** «изучить всё»).
 3. **Build the overview-first skeleton** — the sections to fill, so the deep-dive has a frame.
-4. **Cross-links:** artifact ↔ the user's learning plan (if one exists, e.g. in `example-knowledge-base/Learning/`) ↔ adjacent wiki pages (one primary location + short cross-link; never duplicate content).
+4. **Cross-links:** artifact ↔ the user's learning plan (if one exists, e.g. in `knowledge-base/Learning/`) ↔ adjacent wiki pages (one primary location + short cross-link; never duplicate content).
 5. **Plan-aware (only if the user keeps a learning plan or competency tracker):** if the topic matches an item in it, mark it as «в работе сейчас» in that plan and note the pick in the plan's log. If there is no plan — skip this step.
 
 ### ② Session — the dialogue (the core)

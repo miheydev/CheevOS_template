@@ -220,7 +220,7 @@ Format:
 ### Шаг 4: Сохранить
 
 Сохрани бриф в файл рядом с будущей статьёй:
-- Для клиентского проекта: `example-agency/Docs/Content/SEO-Briefs/seo-brief-YYYY-MM-DD-[slug].md`
+- Для клиентского проекта: `<проект>/Docs/Content/SEO-Briefs/seo-brief-YYYY-MM-DD-[slug].md`
 - По умолчанию: в папку `Docs/` текущего проекта или в текущую директорию
 
 ---
