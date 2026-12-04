@@ -66,6 +66,18 @@ scripts/                  утилиты пространства
 - `AGENTS.md` запрещает хранить секреты вне `.env`, требует закреплять версии MCP-серверов и не отправлять персональные данные в интернет.
 - Ключи для внешних сервисов (OpenAI, Apify и т. п.) — только в `.env`.
 
+### Об авторе
+
+Шаблон собрал Игорь Михеев — основатель AI Automation Agency (AAA), сооснователь клуба AI Practiq, автор курса AI Sprint, ведущий корпоративных программ обучения и AI Traction.
+
+Шаблон вырос из рабочего пространства, через которое Игорь с помощью Claude Code и агентов управляет агентством: сделки, счета и документы, разбор встреч, контент, тендеры.
+
+- Telegram-канал про ИИ и бизнес — [@i_mikheev](https://t.me/i_mikheev)
+- LinkedIn — [igor-mikheev](https://www.linkedin.com/in/igor-mikheev/)
+- Клуб AI Practiq — [@aipractiq](https://t.me/aipractiq)
+- Блог на Sostav — [sostav.ru/blogs/293812](https://www.sostav.ru/blogs/293812)
+- Программа «Claude Code для команд» — [ai-sprint.ru](https://ai-sprint.ru)
+
 ### Авторы и лицензии
 
 - Шаблон — MIT.
