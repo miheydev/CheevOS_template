@@ -49,7 +49,7 @@ PDF → всегда используй для визуальной верифи
 
 Запусти скрипт:
 ```bash
-python3 ~/.Codex/skills/design-system-extractor/scripts/parse-webarchive.py "<path-to-file.webarchive>" --output-dir /tmp/ds-extract
+python3 .agents/skills/design-system-extractor/scripts/parse-webarchive.py "<path-to-file.webarchive>" --output-dir /tmp/ds-extract
 ```
 
 Скрипт извлекает из бинарного plist:
@@ -78,7 +78,7 @@ Safari → File → Save As → формат "Web Archive (.webarchive)"
 ## Phase 1B — Извлечение через Playwright
 
 ```bash
-python3 ~/.Codex/skills/design-system-extractor/scripts/extract.py "<URL>" --dark-mode --output-dir /tmp/ds-extract
+python3 .agents/skills/design-system-extractor/scripts/extract.py "<URL>" --dark-mode --output-dir /tmp/ds-extract
 ```
 
 Скрипт через Playwright:
